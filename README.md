@@ -1,12 +1,12 @@
 <div align="center">
-  <h1>[Your Name]</h1>
+  <h1>Ctrl-X</h1>
   
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=AI+Engineer;Blockchain+Developer;Full+Stack+Innovator" alt="Typing SVG" />
   </a>
 
   <p>
-    ✨ <i>[Your Short Bio or Tagline here, e.g., Vibing with AI & building cool tech]</i> ✨
+    ✨ <i>Building the backbone of the web.</i> 
   </p>
 
   <p>
@@ -26,6 +26,7 @@
 </div>
 
 ---
+<!-- 
 
 ### 🔍 Experience
 
@@ -58,7 +59,7 @@
 </table>
 
 ---
-
+-->
 ### 🔧 Technical Arsenal
 
 | Category | Skills |
